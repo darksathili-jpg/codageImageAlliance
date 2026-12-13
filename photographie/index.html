@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr" data-theme="sombre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La photographie numérique · Archives de l’Alliance · SNT</title>
+<meta name="description" content="Cinq activités interactives de SNT en seconde pour comprendre le capteur, le dématriçage, les traitements en Python et les données EXIF.">
+<link rel="icon" href="assets/iris.svg">
+<link rel="preload" href="assets/bar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script defer src="cours.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="brand" href="#accueil" aria-label="Archives de l’Alliance, accueil"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" fill="none" stroke-width="2.4"/><g stroke="currentColor" fill="none" stroke-width="2.4"><path d="M3 14h20.46" transform="rotate(0 20 20)"/><path d="M3 14h20.46" transform="rotate(60 20 20)"/><path d="M3 14h20.46" transform="rotate(120 20 20)"/><path d="M3 14h20.46" transform="rotate(180 20 20)"/><path d="M3 14h20.46" transform="rotate(240 20 20)"/><path d="M3 14h20.46" transform="rotate(300 20 20)"/></g></svg><span>Archives <b>de l’Alliance</b></span></a>
+<nav aria-label="Navigation principale">
+<a href="#accueil">Accueil</a>
+<div class="drop"><button aria-expanded="false" aria-controls="steps">Activités <i data-icon="down"></i></button><div class="popup" id="steps" hidden></div></div>
+<a href="#memo">Fiche mémo</a><a href="#quiz">Quiz final</a>
+</nav>
+<div class="utilities">
+<button class="outlined" id="notes"><i data-icon="book"></i><span>Carnet<span class="wide"> de mission</span></span></button>
+<div class="drop"><button id="theme" aria-label="Choisir le mode d’affichage" title="Affichage" aria-controls="themes" aria-expanded="false"><i data-icon="sun"></i><i data-icon="down"></i></button>
+<div class="popup" id="themes" hidden><button data-mode="sombre">Sombre</button><button data-mode="clair">Clair</button><button data-mode="projection">Vidéoprojecteur</button></div></div>
+</div>
+</div></header>
+<main id="contenu" tabindex="-1">
+<section id="home">
+<div class="hero">
+<div class="wrap heroInner">
+<div class="eyebrow"><span></span>SNT <b>/</b> Classe de seconde</div>
+<h1>La photographie<br><em>numérique</em></h1>
+<p>De la lumière au pixel, découvre comment le droïde de l’Alliance capture, traite et transmet ses images.</p>
+<div class="actions"><a class="btn" href="#prise" id="start">Commencer la mission <i data-icon="arrow"></i></a><button class="brief" id="brief"><i data-icon="play"></i>Voir le briefing</button></div>
+<div class="facts"><span><i data-icon="layers"></i>5 activités</span><span><i data-icon="clock"></i>2 séances</span><span><i data-icon="award"></i>Quiz final</span></div>
+</div>
+<div class="hud" aria-hidden="true"><span></span> OR-7 <b>•</b> 1/500 s <b>•</b> f/4 <b>•</b> ISO 200</div>
+</div>
+<div class="wrap course" id="parcours">
+<div class="sectionline"><h2>Parcours de mission</h2><div class="progress"><div id="progressBar"></div><span id="progress"></span></div></div>
+<div id="cards"></div>
+</div>
+</section>
+<section id="page" class="wrap" hidden></section>
+</main>
+<footer><div class="wrap"><span>Archives de l’Alliance <b>·</b> SNT Seconde</span><a href="../">Le codage des images <i data-icon="out"></i></a><button id="sources">Sources et crédits</button></div></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"><div class="dialogHead"><h2 id="modalTitle"></h2><button aria-label="Fermer" id="close"><i data-icon="close"></i></button></div><div id="modalBody"></div></dialog>
+<noscript>Active JavaScript pour accéder aux activités et au carnet de mission.</noscript>
+</body></html>
