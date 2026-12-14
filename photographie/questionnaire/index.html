@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr" data-theme="sombre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questionnaire · Photographie numérique · SNT Seconde</title>
+<link rel="icon" href="../assets/iris.svg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="questionnaire.css">
+<script defer src="questions.js"></script>
+<script defer src="questionnaire.js"></script>
+</head>
+<body>
+<a class="skip" href="#partie">Aller aux questions</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../assets/iris.svg" width="38" height="38" alt=""><span>Archives <b>de l’Alliance</b></span></a>
+<div class="tools">
+<a href="../" target="_blank" rel="noopener">Cours <span aria-hidden="true">↗</span></a>
+<a href="questionnaire-photo.pdf" download>PDF vierge <span aria-hidden="true">↓</span></a>
+<button id="file" class="outlined">Mes réponses</button>
+</div>
+</div></header>
+<main>
+<div class="banner"><div class="wrap">
+<div class="eyebrow"><span></span>SNT &nbsp; / &nbsp; Seconde</div>
+<h1>Photographie numérique</h1>
+<p>Questionnaire de mission &nbsp; · &nbsp; 30 questions</p>
+</div></div>
+<noscript>Active JavaScript pour répondre en ligne ou utilise le lien « PDF vierge ».</noscript>
+<div class="wrap study">
+<aside>
+<div class="meter"><div><strong>Progression</strong><span id="count"></span></div><progress id="progressAll" max="30" value="0" aria-label="Questions renseignées"></progress></div>
+<div id="menu" aria-label="Parties du questionnaire" role="navigation"></div>
+<p class="notice" role="status" id="status"></p>
+</aside>
+<section id="partie" tabindex="-1">
+<div class="topline"><div class="label" id="stage"></div><a id="lesson" href="../" class="btn" target="_blank" rel="noopener">Ouvrir l’activité ↗</a></div>
+<h2 id="heading"></h2>
+<p id="goal"></p>
+<p id="help"></p>
+<form id="questions" autocomplete="off"></form>
+<div class="end"><a id="back" class="secondary">← Précédent</a><a class="btn" id="next">Suite →</a><button class="btn" id="finish" hidden>Voir mon bilan</button></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><a href="../../">Le codage des images</a><a href="../">La photographie numérique</a><button id="mode">Mode clair</button></div></footer>
+<dialog aria-labelledby="modalTitle" id="files"><div class="dialogHead"><h2 id="modalTitle">Mes réponses</h2><button id="close" aria-label="Fermer">✕</button></div>
+<div id="modalBody">
+<p id="summary"></p><div id="missing"></div>
+<p>Renseigne ton nom ou le code demandé par ton professeur avant d’exporter ton travail.</p>
+<div class="identity"><label>Nom ou code<input type="text" id="student" maxlength="60" autocomplete="off"></label><label>Classe<input type="text" id="group" maxlength="20" autocomplete="off"></label></div>
+<div class="inline"><button id="export" class="btn">Télécharger mes réponses</button><button id="print" class="secondary">Imprimer / PDF</button></div>
+<small>Le fichier HTML contient les réponses des six parties. Remets-le à ton professeur ou importe-le ici pour reprendre ton travail sur un autre ordinateur.</small>
+<div class="inline"><button class="secondary" id="import">Importer mon fichier HTML</button><input id="upload" type="file" accept=".html" hidden></div>
+<p id="info" role="status"></p>
+<div class="clean"><p>Sur un poste partagé, vérifie ton fichier puis efface tes réponses locales. Le carnet et le quiz du cours restent séparés.</p><button id="clear" class="link">Effacer ce questionnaire du navigateur</button></div>
+</div></dialog>
+<div id="paper"></div>
+</body></html>

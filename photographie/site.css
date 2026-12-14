@@ -268,3 +268,9 @@ body:has(dialog[open]){overflow:hidden}
 }
 .optique{max-width:780px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .optique svg[role=img]:not(.brand svg){display:block;width:100%;height:auto}
+
+.worksheet{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:12px;margin:0 0 32px;padding:17px 22px}
+.worksheet strong{color:var(--cyan);font-size:1.12rem}
+.worksheet p{color:var(--muted)}
+@media(max-width:450px){.worksheet{padding:16px}.worksheet a{width:100%;font-size:.9rem}}
+@media print{.worksheet{display:none}}
