@@ -78,3 +78,6 @@ footer .wrap a{margin:0}footer button{margin-left:auto}
  footer button{margin:0}
 }
 @media(min-width:651px){.grid label b{display:none}}
+.rubric{margin-top:18px;border-left:3px solid var(--accent);padding:3px 0 3px 13px;font-size:.92rem}
+.rubric strong{color:var(--accent)}
+.rubric p{color:var(--muted);margin:5px 0 0}

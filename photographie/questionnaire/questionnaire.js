@@ -45,7 +45,7 @@ function show(scroll=true){
  current=Math.max(0,sections.findIndex(s=>s.slug===location.hash.slice(1)));
  const s=sections[current];
  $$('#menu a').forEach((el,i)=>i===current?el.setAttribute('aria-current','step'):el.removeAttribute('aria-current'));
- $('#stage').textContent='Partie '+(current+1)+' / 6';
+ $('#stage').textContent='Partie '+(current+1)+' / 6 · 5 pts';
  $('#heading').textContent=s.title;
  $('#goal').textContent=s.goal;
  $('#help').textContent=((current===0?'Clique sur « Ouvrir l’activité ». Garde le cours ouvert dans le nouvel onglet et reviens ici pour répondre. ':'')+s.tip).replaceAll('1/500 s','1/500\u00a0s');
@@ -81,9 +81,9 @@ $('#close').onclick=()=>dialog.close();
 function text(s){const p=document.createElement('span');p.textContent=s;return p.innerHTML}
 function report(){
  const cell=k=>text(answers[k]?.trim()||'—');
- let out=`<h1>Photographie numérique</h1><p>${cell('student')} &nbsp; · &nbsp; ${cell('group')} &nbsp; · &nbsp; SNT seconde &nbsp; · &nbsp; ${questions.filter(complete).length} / 30 questions remplies</p>`;
+ let out=`<h1>Photographie numérique</h1><p>${cell('student')} &nbsp; · &nbsp; ${cell('group')} &nbsp; · &nbsp; SNT seconde &nbsp; · &nbsp; ${questions.filter(complete).length} / 30 questions remplies</p><p>1 point par question · Demi-points possibles · Total ______ / 30 · Note ______ / 20 (total × 2/3)</p>`;
  for(const s of sections){
-  out+=`<article><h2>${s.title}</h2>`;
+  out+=`<article><h2>${s.title} <span style="float:right;font-size:12pt">_____ / 5</span></h2>`;
   for(const q of s.qs){
    out+=`<section><h3>${pad(q.n)} · ${q.prompt}</h3>`;
    if(q.rows){
